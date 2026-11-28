@@ -32,9 +32,15 @@ ul > div {
     margin: 0;
     padding: 0;
 }
+nav ul > div:first-child {
+    gap: 4px;
+}
 
+nav ul > div:last-child {
+    gap: 10px;
+}
 li {
-    margin-right: 25px;
+    margin-right: 0;
     color: var(--text);
     font-size: 1rem;
     font-weight: 500;
@@ -46,6 +52,47 @@ li > a {
     color: var(--text);
 }
 
+nav .nav-datasets,
+nav .nav-models {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav .nav-datasets {
+    width: 130px;
+    height: 38px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+nav .nav-models {
+    width: 92px;
+    height: 38px;
+    text-align: center;
+}
+
+nav .nav-my-datasets {
+    width: 150px;
+}
+
+nav .nav-login {
+    width: 92px;
+}
+
+nav .nav-register {
+    width: 112px;
+}
+
+nav .nav-my-datasets a,
+nav .nav-login a,
+nav .nav-register a {
+    width: 100%;
+    min-height: 38px;
+    text-align: center;
+    white-space: nowrap;
+}
+
 #form_search {
     display: flex;
     align-items: center;
@@ -53,7 +100,7 @@ li > a {
     border-radius: 50px;
     padding: 8px 15px;
     background-color: transparent;
-    margin-right: 25px;
+    margin-right: 0;
 }
 
 #input_search {
@@ -81,6 +128,8 @@ li > a {
 }
 
 #theme-toggle {
+    position: static;
+    flex: 0 0 44px;
     background: transparent;
     border: none;
     font-size: 20px;
@@ -88,8 +137,32 @@ li > a {
     color: var(--text);
 }
 
+.language-switcher {
+    margin-right: 0;
+}
+
+#language-select {
+    width: 112px;
+    min-width: 112px;
+    height: 38px;
+    padding: 0 28px 0 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+@media (max-width: 1240px) {
+    #language-select {
+        min-width: 96px;
+    }
+}
+
 #sidebar {
     display: flex;
+    z-index: 1100;
     flex-direction: column;
     position: fixed;
     top: 0;
@@ -129,6 +202,11 @@ li > a {
 }
 
 #button_close_sidebar {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    background: transparent;
+    color: var(--text);
     font-size: 1.5rem;
     display: flex;
     margin: 10px;
@@ -142,6 +220,33 @@ li > a {
 
     nav ul li, nav ul input, #form_search {
         display: none;
+    }
+
+    nav ul .language-switcher,
+    nav ul li:has(#theme-toggle),
+    nav ul #theme-toggle,
+    nav ul .language-switcher li {
+        display: block;
+    }
+
+    nav ul > div:last-child {
+        gap: 8px;
+    }
+
+    nav .nav-datasets,
+    nav .nav-models,
+    nav .nav-my-datasets,
+    nav .nav-login,
+    nav .nav-register {
+        width: auto;
+    }
+
+    nav .nav-datasets,
+    nav .nav-models,
+    nav .nav-my-datasets,
+    nav .nav-login,
+    nav .nav-register {
+        width: auto;
     }
 }
 

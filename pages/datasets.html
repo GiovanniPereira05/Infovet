@@ -4,36 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="../js/modoEscuro.js"></script>
     <title>Datasets</title>
     <link rel="stylesheet" href="../css/header.css">
     <link rel="stylesheet" href="../css/style.css">
-    
-    
+    <link rel="stylesheet" href="../css/datasets.css">
+    <link rel="stylesheet" href="../css/footer.css">
 </head>
 
 <body>
-<header>
-        <nav>
-            <ul>
-                <div>
-                    <div id="hamburguer" class="hamburguer">
-                        <span>☰</span>
-                    </div>
-                    <li><a href="../index.html"><img src="../img/infovet_img.png" alt="" class="logo-infomed"></a></li>
-                    <li><a href="../pages/datasets.html">Datasets</a></li>
-                    <li><a href="../pages/registros.html">Modelos</a></li>
-                </div>
-                <div>
-                    <form id="form_search">
-
-                        <input type="text" placeholder="Pesquisar" id="input_search" />
-                    </form>
-                    <li><a href="../pages/login.html">Entrar</a></li>
-                    <li id="cadastro"><a href="../pages/cadastro.html">Cadastrar</a></li>
-                </div>
-            </ul>
-        </nav>
-    </header>
+    <header></header>
 
     <div id="sidebar">
         <div id="button_close_sidebar">
@@ -49,9 +29,70 @@
             <li><a href="../pages/login.html">Entrar</a></li>
             <li><a href="../pages/cadastro.html">Cadastrar</a></li>
         </ul>
-    </div>  
-        <script src="js/headerSidebar.js"></script>
-        <script src="js/modoEscuro.js"></script>
+    </div>
+
+    <main class="datasets-page">
+        <section class="datasets-heading">
+            <h1>Datasets</h1>
+            <p>Explore os principais datasets da área veterinária</p>
+        </section>
+
+        <div class="dataset-filter" role="group" aria-label="Filtros de datasets">
+            <button type="button" aria-pressed="false">Gatos</button>
+            <button type="button" aria-pressed="false">Cachorro</button>
+            <button type="button" aria-pressed="false">Coelho</button>
+            <button type="button" aria-pressed="false">Peixe</button>
+            <button type="button" aria-pressed="false">Ganso</button>
+            <button type="button" aria-pressed="false">São Paulo</button>
+            <button type="button" aria-pressed="false">Otite</button>
+            <button type="button" aria-pressed="false">Raiva</button>
+            <button type="button" aria-pressed="false">CAVALO</button>
+            <button type="button" aria-pressed="false">Giardíase</button>
+            <button type="button" aria-pressed="false">Criptocose</button>
+            <button type="button" aria-pressed="false">CAVALO</button>
+        </div>
+
+        <section class="dataset-section">
+            <div class="dataset-section-title">
+                <h2><span aria-hidden="true">★</span> Em destaque</h2>
+                <a href="#">Ver Mais...</a>
+            </div>
+            <p class="dataset-section-subtitle">Datasets em destaque no momento</p>
+            <div class="catalog-grid">
+                <article class="catalog-card"><a href="dataset.html"><img src="../img/datasets/dataset_1.png" alt="Criptococose"><div class="catalog-card-info"><h3>Criptococose no Brasil em 2025</h3><p>Por Camilla · 128 · 100 downloads · 1 arquiv.v(JSON) · 11k registros</p></div><div class="catalog-card-footer"><span>⬇ 128</span><span>🇧🇷 🇺🇸</span></div></a></article>
+                <article class="catalog-card"><a href="dataset.html"><img src="../img/datasets/dataset_2.png" alt="Parvovírus"><div class="catalog-card-info"><h3>Canine Parvovírus em São Paulo - 2023</h3><p>Por Arthur · 100 · 100 downloads · 1 arquiv.v(JSON) · 11k registros</p></div><div class="catalog-card-footer"><span>⬇ 100</span><span>🇧🇷 🇺🇸</span></div></a></article>
+                <article class="catalog-card"><a href="dataset.html"><img src="../img/datasets/dataset_3.png" alt="Otite"><div class="catalog-card-info"><h3>Otite em gatos no Brasil em 2019</h3><p>Por Matheus · 128 · 28 downloads · 2 arquiv.v(USB) · 1k registros</p></div><div class="catalog-card-footer"><span>⬇ 128</span><span>🇧🇷 🇺🇸</span></div></a></article>
+                <article class="catalog-card"><a href="dataset.html"><img src="../img/datasets/dataset_6.jpg" alt="Depressão em gatos"><div class="catalog-card-info"><h3>Casos de depressão em gatos - 2023</h3><p>Por Cara de Carvalho · 128 · 100 downloads · 2 arquiv.v(JSON) · 100k registros</p></div><div class="catalog-card-footer"><span>⬇ 128</span><span>🇧🇷 🇺🇸</span></div></a></article>
+                <article class="catalog-card"><a href="dataset.html"><img src="../img/datasets/dataset_7.jpg" alt="Cinomose em cavalos"><div class="catalog-card-info"><h3>Cinomose em cavalos - Brasil</h3><p>Por Juan · 86 · 1 downloads · 1 arquiv.v(JSON) · 100k registros</p></div><div class="catalog-card-footer"><span>⬇ 86</span><span>🇧🇷 🇺🇸</span></div></a></article>
+            </div>
+        </section>
+
+        <section class="dataset-section">
+            <div class="dataset-section-title">
+                <h2><span aria-hidden="true">★</span> No Brasil</h2>
+                <a href="#">Ver Mais...</a>
+            </div>
+            <p class="dataset-section-subtitle">Os principais datasets no Brasil</p>
+            <div class="catalog-grid">
+                <article class="catalog-card"><a href="dataset.html"><img src="../img/datasets/dataset_1.png" alt="Criptococose"><div class="catalog-card-info"><h3>Criptococose no Brasil em 2025</h3><p>Por Camilla · 128 · 100 downloads · 1 arquiv.v(JSON) · 11k registros</p></div><div class="catalog-card-footer"><span>⬇ 128</span><span>🇧🇷 🇺🇸</span></div></a></article>
+                <article class="catalog-card"><a href="dataset.html"><img src="../img/datasets/dataset_2.png" alt="Parvovírus"><div class="catalog-card-info"><h3>Canine Parvovírus em São Paulo - 2023</h3><p>Por Arthur · 100 · 100 downloads · 1 arquiv.v(JSON) · 11k registros</p></div><div class="catalog-card-footer"><span>⬇ 100</span><span>🇧🇷 🇺🇸</span></div></a></article>
+                <article class="catalog-card"><a href="dataset.html"><img src="../img/datasets/dataset_3.png" alt="Otite"><div class="catalog-card-info"><h3>Otite em gatos no Brasil em 2019</h3><p>Por Matheus · 128 · 28 downloads · 2 arquiv.v(USB) · 1k registros</p></div><div class="catalog-card-footer"><span>⬇ 128</span><span>🇧🇷 🇺🇸</span></div></a></article>
+                <article class="catalog-card"><a href="dataset.html"><img src="../img/datasets/dataset_6.jpg" alt="Depressão em gatos"><div class="catalog-card-info"><h3>Casos de depressão em gatos - 2023</h3><p>Por Cara de Carvalho · 128 · 100 downloads · 2 arquiv.v(JSON) · 100k registros</p></div><div class="catalog-card-footer"><span>⬇ 128</span><span>🇧🇷 🇺🇸</span></div></a></article>
+                <article class="catalog-card"><a href="dataset.html"><img src="../img/datasets/dataset_7.jpg" alt="Cinomose em cavalos"><div class="catalog-card-info"><h3>Cinomose em cavalos - Brasil</h3><p>Por Juan · 86 · 1 downloads · 1 arquiv.v(JSON) · 100k registros</p></div><div class="catalog-card-footer"><span>⬇ 86</span><span>🇧🇷 🇺🇸</span></div></a></article>
+            </div>
+        </section>
+    </main>
+
+        <script>
+            document.querySelectorAll('.dataset-filter button').forEach(function (button) {
+                button.addEventListener('click', function () {
+                    const selected = button.getAttribute('aria-pressed') === 'true';
+                    button.setAttribute('aria-pressed', selected ? 'false' : 'true');
+                });
+            });
+        </script>
+        <script src="../js/headerSidebar.js"></script>
+        <script src="../js/i18n.js"></script>
 </body>
 
 </html>
