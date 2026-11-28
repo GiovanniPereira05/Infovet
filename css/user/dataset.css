@@ -6,6 +6,10 @@
 
 }
 
+.container.header-container {
+    width: 80%;
+}
+
 #datasets_user {
     display: flex;
     flex-direction: column;

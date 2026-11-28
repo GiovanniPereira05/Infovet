@@ -34,10 +34,14 @@ ul > div {
 }
 nav ul > div:first-child {
     gap: 4px;
+    flex-shrink: 0;
 }
 
 nav ul > div:last-child {
     gap: 10px;
+    flex-wrap: nowrap;
+    min-width: 0;
+    flex-shrink: 1;
 }
 li {
     margin-right: 0;
@@ -60,28 +64,32 @@ nav .nav-models {
 }
 
 nav .nav-datasets {
-    width: 130px;
+    min-width: 170px;
+    max-width: 190px;
+    padding: 0 10px;
     height: 38px;
     text-align: center;
     white-space: nowrap;
 }
 
 nav .nav-models {
-    width: 92px;
+    min-width: 92px;
+    padding: 0 8px;
     height: 38px;
     text-align: center;
 }
 
 nav .nav-my-datasets {
-    width: 150px;
+    min-width: 150px;
+    max-width: 180px;
 }
 
 nav .nav-login {
-    width: 92px;
+    min-width: 120px;
 }
 
 nav .nav-register {
-    width: 112px;
+    min-width: 120px;
 }
 
 nav .nav-my-datasets a,
@@ -109,7 +117,7 @@ nav .nav-register a {
     background-color: transparent;
     font-size: 1rem;
     color: var(--text);
-    width: 150px;
+    width: 100px;
 }
 
 #input_search::placeholder {

@@ -13,7 +13,27 @@
 </head>
 
 <body>
-    <header></header>
+    <div class="container">
+        <header>
+        <nav aria-label="Navegação principal">
+            <ul>
+                <div class="link-hover">
+                    <div id="hamburguer" class="hamburguer"><span>☰</span></div>
+                    <li><a href="../index.html" aria-label="Página inicial"><img src="../img/infovet_img.png" alt="InfoVet" class="logo-infomed"></a></li>
+                    <li class="nav-datasets"><a href="datasets.html">Datasets</a></li>
+                    <li class="nav-models"><a href="registros.html">Modelos</a></li>
+                </div>
+                <div>
+                    <form id="form_search" role="search"><label for="input_search" class="sr-only">Pesquisar</label><input type="text" placeholder="Pesquisar" id="input_search"></form>
+                    <li class="nav-my-datasets"><a href="user/dataset.html" class="btn-header" id="btn-meus-datasets">Meus Datasets</a></li>
+                    <li class="nav-login"><a href="login.html" class="btn-header" id="btn-entrar">Entrar</a></li>
+                    <li class="nav-register" id="cadastro"><a href="cadastro.html" class="btn-header" id="btn-cadastrar">Cadastrar</a></li>
+                    <li><button id="theme-toggle" aria-label="Alternar modo escuro">🌙</button></li>
+                </div>
+            </ul>
+        </nav>
+        </header>
+    </div>
 
     <div id="sidebar">
         <div id="button_close_sidebar">
